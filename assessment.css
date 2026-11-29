@@ -1,16 +1,42 @@
-body{
+body {
   background-color: #ddaacc;
   color: #fdffff;
-  width: 500px;
+  max-width: 500px;
+  width: 100%;
   margin-right: auto;
   margin-left: auto;
 }
-button{
+
+body[data-theme="rose"] {
+  background-color: #ddaacc;
+  color: #212529;
+}
+
+body[data-theme="dark"] {
+  background-color: #1e2229;
+  color: #f8f9fa;
+}
+
+body[data-theme="ocean"] {
+  background-color: #cde8f6;
+  color: #1b2a38;
+}
+
+button {
   padding: 5px 20px;
-  background-color:skyblue;
-  color:#fdffff;
+  background-color: skyblue;
+  color: #fdffff;
   border-style: none;
 }
-input{
+
+input {
   height: 20px;
+}
+
+#history-list .list-group-item {
+  transition: transform 0.12s ease;
+}
+
+#history-list .list-group-item-action:hover {
+  transform: translateY(-1px);
 }
